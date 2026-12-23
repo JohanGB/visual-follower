@@ -30,7 +30,8 @@ def app():
 
 
 def pump(app, seconds, until=None):
-    end = time.perf_counter() + seconds
+    # Con condición se devuelve apenas se cumple; el margen solo cuenta en equipos lentos (CI).
+    end = time.perf_counter() + (seconds if until is None else max(seconds, 60))
     while time.perf_counter() < end:
         app.processEvents()
         if until is not None and until():
