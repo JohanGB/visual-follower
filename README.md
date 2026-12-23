@@ -249,9 +249,9 @@ cada calibración y se puede borrar sin afectar el funcionamiento.
 
 ## Limitaciones
 
-- **Sin validación con personas reales todavía.** El pipeline se probó con MediaPipe real
-  sobre un video generado desde una imagen de un rostro, pero no con alguien siguiendo el
-  círculo. La pantalla de resultados dará la primera medición real.
+- **Validada con una sola persona.** Los únicos datos reales son tres sesiones de una persona
+  con la versión 0.3 (ver «Primeros datos reales»). Las correcciones de la 0.4 solo se midieron
+  en simulación: falta repetir la calibración con esa versión y con más personas.
 - **La resolución limita la precisión.** Con 640×480 a 60 cm, el iris mide unos 11 px, y
   1 px de error en el iris equivale a ~5.7°, unos 200 px en un monitor de 24". Sirve para
   saber en qué zona miras, no para detectar palabras. `frame_width` y `frame_height` en
@@ -262,8 +262,8 @@ cada calibración y se puede borrar sin afectar el funcionamiento.
   varias opciones, el resultado puede salir algo optimista.
 - **Pose extrema.** En la simulación, el caso combinado casi duplica el error.
 - **Un solo monitor:** trabaja sobre la pantalla principal.
-- **Windows:** la lectura del EDID solo se ha probado con simulaciones del sistema; la app ya corrió
-  en Windows, pero esa parte es nueva.
+- **Windows:** las pruebas pasan en Windows real (CI de GitHub, sin cámara ni monitor físico). La
+  lectura del EDID de un monitor de verdad sigue sin comprobarse.
 
 ## Pruebas
 
