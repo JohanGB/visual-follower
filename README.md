@@ -4,6 +4,8 @@
 
 ![pruebas](https://github.com/JohanGB/visual-follower/actions/workflows/pruebas.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB) ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
 
+[![La historia del proyecto: qué es, cómo funciona y a qué se llegó](docs/historia.png)](https://johangb.github.io/proyectos/seguimiento-de-mirada.html)
+
 Seguimiento de mirada con webcam, 100 % local y en CPU. Estima hacia dónde miras
 en la pantalla, avisa si llevas más de 3 segundos fuera de ella y, al salir,
 genera un mapa de calor de tus fijaciones.

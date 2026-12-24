@@ -4,6 +4,8 @@
 
 ![tests](https://github.com/JohanGB/visual-follower/actions/workflows/pruebas.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB) ![License](https://img.shields.io/badge/license-MIT-green)
 
+[![The story of the project: what it is, how it works and where it got to](docs/historia.en.png)](https://johangb.github.io/en/projects/seguimiento-de-mirada.html)
+
 Webcam gaze tracking, **100 % local and CPU-only**. It estimates where you are looking on the
 screen, warns you after more than 3 seconds looking away, and on exit generates a heatmap of your
 fixations. No frame is ever written to disk or leaves the computer.
